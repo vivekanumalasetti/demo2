@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="/Users/avijay/SDET/com.Capgemini.OneToMany/src/main/java/com/Capgemini/OneToMany/com/Capgemini/OneToMany/App.java"/>
+			<item value="/Users/avijay/SDET"/>
+			<item value="/Users/avijay/Capgemini_training/Advance Java/Tasks/hibernatedemo2_crud"/>
+			<item value="/Users/avijay/SDET/com.Capgemini.TestingOPPS/src/test/java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.Capgemini.ManyToMany1.com.Capgemini.ManyToMany1"/>
+			<item value="com.Capgemini.ManyToMany1"/>
+			<item value="com.Capgemini.ManyToMany.com.Capgemini.ManyToMany"/>
+			<item value="com.Capgemini.ManyToOne.com.Capgemini.ManyToOne"/>
+			<item value="com.Capgemini.EmplyeeNest.com.Capgemini.EmplyeeNest"/>
+		</list>
+		<list key="groupId">
+			<item value="com.Capgemini.ManyToMany1"/>
+			<item value="com.Capgemini."/>
+			<item value="com.Capgemini.ManyToMany"/>
+			<item value="com.Capgemini.ManyToOne"/>
+			<item value="com.Capgemini.EmplyeeNest"/>
+		</list>
+		<list key="artifactId">
+			<item value="com.Capgemini.ManyToMany1"/>
+			<item value="ManyToMany1"/>
+			<item value="com.Capgemini.ManyToMany"/>
+			<item value="com.Capgemini.ManyToOne"/>
+			<item value="com.Capgemini.EmplyeeNest"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

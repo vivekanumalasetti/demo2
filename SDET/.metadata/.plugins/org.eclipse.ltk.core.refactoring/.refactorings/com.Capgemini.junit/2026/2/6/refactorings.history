@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.Capgemini.junitTest.Calculator&apos; to &apos;CalculatorTest&apos;&#x0A;- Original project: &apos;com.Capgemini.junit&apos;&#x0A;- Original element: &apos;com.Capgemini.junitTest.Calculator&apos;&#x0A;- Renamed element: &apos;com.Capgemini.junitTest.CalculatorTest&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Calculator&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.Capgemini.junitTest{Calculator.java[Calculator" matchStrategy="1" name="CalculatorTest" qualified="false" references="true" similarDeclarations="false" stamp="1770458222472" textual="false" version="1.0"/>
+</session>
